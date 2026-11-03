@@ -1,5 +1,5 @@
 # Sobre mim...
-Tenho 16 anos de idade, sou estudante do Senai e espero seguir na área de tecnologia para o futuro. Gosto de esportes, especialmente futebol, tenho como time favorito o Santos FC. Gosto de filmes e séries e muitos tipos de música, a ponto de não conseguir escolher um favorito. Sigo firme em minha religião e sempre buscando melhorar como pessoa.
+Tenho 17 anos de idade, sou estudante do Senai e espero seguir na área de tecnologia para o futuro. Gosto de esportes, especialmente futebol, tenho como time favorito o Santos FC. Gosto de filmes e séries e muitos tipos de música, a ponto de não conseguir escolher um favorito. Sigo firme em minha religião e sempre buscando melhorar como pessoa.
 # SENAI
 Ainda em periodo de estudos, graças a meus colegas e ao meu professor Daniel já posso dizer que consegui desenvolver algumas programações e mini projetos que, se Deus quiser, vão evoluir cada vez mais!
 # 🔭 O que espero de meu futuro
